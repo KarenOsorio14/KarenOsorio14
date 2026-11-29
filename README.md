@@ -40,9 +40,11 @@ JavaScript · IndexedDB · Cloudflare Workers
 
 [Probar la app](https://rural11.kd1.workers.dev) · [Código](https://github.com/KarenOsorio14/Rural11)
 
+<a href="https://modulo-eventos-unimayor.kd1.workers.dev"><img src="eventos.png" alt="Diseño del módulo de eventos: catálogo, panel de administración e inscripción confirmada" width="100%"></a>
+
 **[Módulo de eventos Unimayor](https://github.com/KarenOsorio14/modulo-eventos-unimayor)**: eventos deportivos y culturales
 
-Catálogo de eventos con filtros, inscripción con control de cupos y panel de administración. Mi rol en el equipo fue el diseño UX/UI.
+Catálogo de eventos con filtros, inscripción con control de cupos y panel de administración. Mi rol en el equipo fue el diseño UX/UI: diseñé las 15 pantallas del flujo en Figma, desde el catálogo hasta el panel de administración.
 
 HTML · CSS · JavaScript · Node.js · Cloudflare D1
 
