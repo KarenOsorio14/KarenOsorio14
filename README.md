@@ -20,7 +20,7 @@ Python · TensorFlow · Streamlit
 <img src="img/vitrinaapp.png" alt="Pantallas de VitrinaApp: bienvenida, mapa de tiendas y mi vitrina" width="100%">
 
 **[VitrinaApp](https://github.com/karolln/VitrinaApp)**: las tiendas del barrio, en el celular
-App para que las tiendas del barrio muestren sus productos y la gente las encuentre en un mapa, ordenadas por cercanía. La idea y el diseño fueron míos; construí la app móvil y parte del backend, en equipo y con despliegue automático.
+App para que las tiendas del barrio muestren sus productos y la gente las encuentre en un mapa, ordenadas por cercanía. La idea y el diseño de todas las pantallas fueron míos. En el equipo, armé la base de la app móvil (bienvenida, login, registro, perfil de la tienda y mapa) y parte del backend, con despliegue automático.
 React Native (Expo) · NestJS · PostgreSQL · Docker · GitHub Actions
 [Código](https://github.com/karolln/VitrinaApp)
 
