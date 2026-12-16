@@ -10,6 +10,14 @@ Busco **práctica profesional o primer empleo** en desarrollo web o móvil, dise
 
 ### Proyectos
 
+Caballeros Norte: una barbería del barrio, con reservas en línea
+
+Página y sistema para una barbería real del norte de Popayán. Los clientes reservan turno con el barbero que quieren, ven los cortes y la ropa que se vende en el local. El dueño sube las prendas desde su celular y el fondo de la foto se quita solo. Por dentro, un sistema en Google lleva el registro de cortes, la plata de cada barbero, la tarjeta de fidelidad y la agenda, con recordatorios por WhatsApp. Lo hice de principio a fin: entender el negocio, diseñar, programar y publicar con dominio propio.
+
+HTML · CSS · JavaScript · Google Apps Script · Cloudflare Pages
+
+Ver la página · Código
+
 <a href="https://garabato.streamlit.app"><img src="garabato.png" alt="Pantallas de Garabato: inicio, dibujar y resultado" width="100%"></a>
 
 **[Garabato](https://github.com/KarenOsorio14/Garabato)**: aprende inglés dibujando
